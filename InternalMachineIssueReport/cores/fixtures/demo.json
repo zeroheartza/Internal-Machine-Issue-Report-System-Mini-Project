@@ -1,0 +1,31 @@
+[
+  {"model": "cores.machine", "pk": 1, "fields": {"name": "CNC Lathe 01"}},
+  {"model": "cores.machine", "pk": 2, "fields": {"name": "Injection Molding 02"}},
+  {"model": "cores.machine", "pk": 3, "fields": {"name": "Conveyor Line A"}},
+  {"model": "cores.machine", "pk": 4, "fields": {"name": "Air Compressor 03"}},
+  {"model": "cores.machine", "pk": 5, "fields": {"name": "Packaging Robot 01"}},
+  {"model": "cores.machine", "pk": 6, "fields": {"name": "Label Printer 02"}},
+
+  {"model": "cores.issue", "pk": 1, "fields": {"machine": 1, "issue": "Spindle overheating", "description": "Spindle temperature reached 85C after 40 minutes of continuous cutting.", "timestamp": "2026-11-02T01:15:00Z", "status": "Resolved"}},
+  {"model": "cores.issue", "pk": 2, "fields": {"machine": 1, "issue": "Coolant pump noise", "description": "Loud grinding noise from the coolant pump at start-up.", "timestamp": "2026-11-05T03:40:00Z", "status": "In Progress"}},
+  {"model": "cores.issue", "pk": 3, "fields": {"machine": 2, "issue": "Mold temperature unstable", "description": "Mold temperature swings +/- 6C, causing short shots on part #A-114.", "timestamp": "2026-11-06T07:05:00Z", "status": "Open"}},
+  {"model": "cores.issue", "pk": 4, "fields": {"machine": 2, "issue": "Hydraulic oil leak", "description": "Small hydraulic oil leak under the clamp unit.", "timestamp": "2026-11-08T02:20:00Z", "status": "Resolved"}},
+  {"model": "cores.issue", "pk": 5, "fields": {"machine": 3, "issue": "Belt misalignment", "description": "Belt drifts to the left side near station 4.", "timestamp": "2026-11-09T04:30:00Z", "status": "Open"}},
+  {"model": "cores.issue", "pk": 6, "fields": {"machine": 3, "issue": "Sensor not detecting boxes", "description": "Photo sensor at the end of line misses about 1 in 20 boxes.", "timestamp": "2026-11-10T08:45:00Z", "status": "In Progress"}},
+  {"model": "cores.issue", "pk": 7, "fields": {"machine": 3, "issue": "Belt misalignment", "description": "Belt drifted again after the previous adjustment.", "timestamp": "2026-11-14T01:10:00Z", "status": "Open"}},
+  {"model": "cores.issue", "pk": 8, "fields": {"machine": 4, "issue": "Pressure drop", "description": "Line pressure drops from 7 bar to 5 bar during peak hours.", "timestamp": "2026-11-15T06:00:00Z", "status": "Resolved"}},
+  {"model": "cores.issue", "pk": 9, "fields": {"machine": 5, "issue": "Gripper sensor error", "description": "Robot stops with gripper sensor error E-221 several times per shift.", "timestamp": "2026-11-17T03:25:00Z", "status": "Open"}},
+  {"model": "cores.issue", "pk": 10, "fields": {"machine": 5, "issue": "Sensor calibration needed", "description": "Vision sensor rejects good packages after the lighting change.", "timestamp": "2026-11-20T09:50:00Z", "status": "Open"}},
+
+  {"model": "cores.history", "pk": 1, "fields": {"issue": 1, "status": "Open", "timestamp": "2026-11-02T01:15:00Z", "comment": null}},
+  {"model": "cores.history", "pk": 2, "fields": {"issue": 1, "status": "In Progress", "timestamp": "2026-11-02T02:00:00Z", "comment": "Maintenance team checking the cooling fan."}},
+  {"model": "cores.history", "pk": 3, "fields": {"issue": 1, "status": "Resolved", "timestamp": "2026-11-02T05:30:00Z", "comment": "Replaced the cooling fan and cleaned the filter."}},
+  {"model": "cores.history", "pk": 4, "fields": {"issue": 2, "status": "Open", "timestamp": "2026-11-05T03:40:00Z", "comment": null}},
+  {"model": "cores.history", "pk": 5, "fields": {"issue": 2, "status": "In Progress", "timestamp": "2026-11-05T06:10:00Z", "comment": "Spare pump ordered, arrives next week."}},
+  {"model": "cores.history", "pk": 6, "fields": {"issue": 4, "status": "Open", "timestamp": "2026-11-08T02:20:00Z", "comment": null}},
+  {"model": "cores.history", "pk": 7, "fields": {"issue": 4, "status": "Resolved", "timestamp": "2026-11-08T07:45:00Z", "comment": "Replaced the O-ring on the clamp cylinder."}},
+  {"model": "cores.history", "pk": 8, "fields": {"issue": 6, "status": "Open", "timestamp": "2026-11-10T08:45:00Z", "comment": null}},
+  {"model": "cores.history", "pk": 9, "fields": {"issue": 6, "status": "In Progress", "timestamp": "2026-11-11T01:30:00Z", "comment": "Adjusting sensor angle and sensitivity."}},
+  {"model": "cores.history", "pk": 10, "fields": {"issue": 8, "status": "Open", "timestamp": "2026-11-15T06:00:00Z", "comment": null}},
+  {"model": "cores.history", "pk": 11, "fields": {"issue": 8, "status": "Resolved", "timestamp": "2026-11-16T03:00:00Z", "comment": "Fixed an air leak at the main valve."}}
+]
