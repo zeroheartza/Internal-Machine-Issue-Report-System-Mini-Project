@@ -13,6 +13,6 @@ def get_top_k_common_words(issues, top_k=5):
     if(top_k>len(all_word)):
         top_k = len(all_word)
     for i in range(top_k):
-        data = {"word": str(all_word[i][0]), "frequency": int(all_word[i][1])},   
+        data = {"word": str(all_word[i][0]), "frequency": int(all_word[i][1])}
         arr_data.append(data)
     return (arr_data)
